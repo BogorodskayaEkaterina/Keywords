@@ -17,4 +17,4 @@
 
 # Фреймворк и IDE
 - VS Code
-- Python
+- Python: Matplotlib, Tkinter, Wordcloud, Numpy, random
